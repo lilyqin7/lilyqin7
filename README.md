@@ -32,7 +32,7 @@
 - Helped translate the show's creative vision into a polished web experience
 
 ## Selected Projects
-### Unlearning Bias (Jan. 2026 - Apr. 2026)
+### [Unlearning Bias](https://github.com/lilyqin7/unlearning-bias) (Jan. 2026 - Apr. 2026)
 An interactive educational application designed to help users recognize implicit bias through side-by-side image comparisons
-### InstaPark (Feb. 2026)
+### [InstaPark](https://github.com/lilyqin7/InstaPark) (Feb. 2026)
 A full-stack web application that helps users find parking more efficiently
