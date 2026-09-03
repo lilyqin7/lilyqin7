@@ -23,7 +23,7 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 
 ## Work Experience
-### Software Engineering Intern @ Hardly (Jun. 2026 - Present)
+### Software Engineering Intern @ Hardly (Jun. 2026 - Aug. 2026)
 - Leading the redesign and implementation of role-specific dashboards
 ### Software Developer @ Lunar Gala (Oct. 2025 - Feb. 2026)
 - Collaborated with designers and developers to build the annual event website
